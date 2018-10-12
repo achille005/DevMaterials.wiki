@@ -47,3 +47,5 @@ java -jar myWebApp.jar --server.port=8085
 - JavaScript execute action or function in the order they happen.
 - In general use === or !== (instead of == and != ) to compare primitives  
   - Ref: [Equality_comparisons](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
+- In JS functions are objects 
+- In JS primitive are assigned by value ( each variable hold its own copy) - Objects by reference ( each var points to the same object.
