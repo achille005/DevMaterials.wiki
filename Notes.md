@@ -49,3 +49,4 @@ java -jar myWebApp.jar --server.port=8085
   - Ref: [Equality_comparisons](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
 - In JS functions are objects 
 - In JS primitive are assigned by value ( each variable hold its own copy) - Objects by reference ( each var points to the same object.
+- this key word in JS always represent the outer object (not the necessarily the inner in which it resides)
