@@ -45,3 +45,4 @@ java -jar myWebApp.jar --server.port=8085
 - var person = new Object();    is the same as     var person = {};
 - global execution context in java are like main in java. Local variables overwrite global ones
 - JavaScript execute action or function in the order they happen.
+- In general use === or !== (instead of == and != ) to compare primitives  
