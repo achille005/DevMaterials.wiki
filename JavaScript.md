@@ -14,7 +14,8 @@ use "var self = this" inside of local functions/objects and use self in the rest
 - There is no function overloading in JS like you to in Java (you can't use the same name with different number of arguments)
 - IIFE (function(){consol.log("Hi") }());
   -How to affect a global object from an IIFE (see Bookmark)
-- Closure"
+
+- Closure
 function sayHiLater() {
  
     var greeting = 'Hi!';
@@ -26,24 +27,19 @@ function sayHiLater() {
     }, 3000);
     
 }
+
 - Callback
- function tellMeWhenDone(callback) {
- 
+
+function tellMeWhenDone(callback) {
     var a = 1000; // some work
-    var b = 2000; // some work
-    
-    callback(); // the 'callback', it runs the function I give it!
-    
+    var b = 2000; // some work   
+    callback(); // the 'callback', it runs the function I give it!  
 }
 
-tellMeWhenDone(function() {
-   
+tellMeWhenDone(function() { 
     console.log('I am done!');
-    
 });
 
 tellMeWhenDone(function() {
-   
     console.log('All done...');
-    
 });
