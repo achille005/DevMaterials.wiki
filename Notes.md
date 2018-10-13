@@ -52,3 +52,4 @@ java -jar myWebApp.jar --server.port=8085
 - this key word in JS always represent the outer object (not the necessarily the inner in which it resides)
 use "var self = this" inside of local functions/objects and use self in the rest of the code to make sure you are still pointing to the global "this"
 - JS array can hold anything, functions, numbers, strings,... because of its dynamics typing capability.
+- There is no function overloading in JS like you to in Java (you can't use the same name with different number of arguments)
