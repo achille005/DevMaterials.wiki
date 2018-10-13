@@ -35,3 +35,6 @@ export PATH=$PATH:$M2_HOME/bin
 
 Restart the terminal. Test it.
 $mvn -version
+
+###To run your app on a specific port, do:
+java -jar myWebApp.jar --server.port=8085
