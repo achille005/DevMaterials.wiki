@@ -53,3 +53,6 @@ java -jar myWebApp.jar --server.port=8085
 use "var self = this" inside of local functions/objects and use self in the rest of the code to make sure you are still pointing to the global "this"
 - JS array can hold anything, functions, numbers, strings,... because of its dynamics typing capability.
 - There is no function overloading in JS like you to in Java (you can't use the same name with different number of arguments)
+- IIFE (function(){consol.log("Hi") }());
+  -How to affect a global object from an IIFE (see Bookmark)
+- Closure
