@@ -1,4 +1,4 @@
-### How to JavaScript:
+### Notes from [JavaScript: Understanding the Weird Parts Course](https://www.udemy.com/understand-javascript/learn/v4/overview):
 - There are 6 primitive types in javaScript: Undefined, NULL, BOOLEAN, NUMBER, String and Symbol(used in ES6)
   - javaScript follow dymanic types not a static like other language
 - var person = new Object();    is the same as     var person = {};
