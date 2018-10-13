@@ -51,3 +51,4 @@ java -jar myWebApp.jar --server.port=8085
 - In JS primitive are assigned by value ( each variable hold its own copy) - Objects by reference ( each var points to the same object.
 - this key word in JS always represent the outer object (not the necessarily the inner in which it resides)
 use "var self = this" inside of local functions/objects and use self in the rest of the code to make sure you are still pointing to the global "this"
+- JS array can hold anything, functions, numbers, strings,... because of its dynamics typing capability.
