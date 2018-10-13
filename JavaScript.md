@@ -1,7 +1,3 @@
-
-### How to run your app on a specific port, do:
-java -jar myWebApp.jar --server.port=8085
-
 ### How to JavaScript:
 - There are 6 primitive types in javaScript: Undefined, NULL, BOOLEAN, NUMBER, String and Symbol(used in ES6)
   - javaScript follow dymanic types not a static like other language
