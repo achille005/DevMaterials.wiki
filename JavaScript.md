@@ -12,34 +12,34 @@
 use "var self = this" inside of local functions/objects and use self in the rest of the code to make sure you are still pointing to the global "this"
 - JS array can hold anything, functions, numbers, strings,... because of its dynamics typing capability.
 - There is no function overloading in JS like you to in Java (you can't use the same name with different number of arguments)
-- IIFE (function(){consol.log("Hi") }());
+- IIFE `(function(){consol.log("Hi") }());`
   -How to affect a global object from an IIFE (see Bookmark)
 
 - Closure
-function sayHiLater() {
+`function sayHiLater() {`
  
-    var greeting = 'Hi!';
+    `var greeting = 'Hi!';`
     
-    setTimeout(function() {
+    `setTimeout(function() {`
         
-        console.log(greeting);
+        `console.log(greeting);`
         
-    }, 3000);
+    `}, 3000);`
     
-}
+`}`
 
 - Callback
 
-function tellMeWhenDone(callback) {
-    var a = 1000; // some work
-    var b = 2000; // some work   
-    callback(); // the 'callback', it runs the function I give it!  
-}
+`function tellMeWhenDone(callback) {`
+    `var a = 1000; // some work`
+    `var b = 2000; // some work   `
+    `callback(); // the 'callback', it runs the function I give it!  `
+`}`
 
-tellMeWhenDone(function() { 
-    console.log('I am done!');
-});
+`tellMeWhenDone(function() { `
+    `console.log('I am done!');`
+`});`
 
-tellMeWhenDone(function() {
-    console.log('All done...');
-});
+`tellMeWhenDone(function() {`
+    `console.log('All done...');`
+`});`
