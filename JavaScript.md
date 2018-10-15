@@ -16,17 +16,12 @@ use "var self = this" inside of local functions/objects and use self in the rest
   -How to affect a global object from an IIFE (see Bookmark)
 
 - Closure
-`function sayHiLater() {`
- 
-    `var greeting = 'Hi!';`
-    
-    `setTimeout(function() {`
-        
-        `console.log(greeting);`
-        
-    `}, 3000);`
-    
-`}`
+`function sayHiLater() {
+    var greeting = 'Hi!';
+    setTimeout(function() {
+    console.log(greeting);
+    }, 3000);
+  }`
 
 - Callback
 
@@ -36,6 +31,7 @@ use "var self = this" inside of local functions/objects and use self in the rest
     `callback(); // the 'callback', it runs the function I give it!  `
 `}`
 
+
 `tellMeWhenDone(function() { `
     `console.log('I am done!');`
 `});`
@@ -43,3 +39,5 @@ use "var self = this" inside of local functions/objects and use self in the rest
 `tellMeWhenDone(function() {`
     `console.log('All done...');`
 `});`
+
+- Given `myGlobalMethod()` is in global environment, when using `this` to call `aMethod()` defined in `myClass` make sure you call `bind()` on `myGlobalMethod()` e.g. myGlobalMethod(){ this.aMethod()}.bind(myClass)`
