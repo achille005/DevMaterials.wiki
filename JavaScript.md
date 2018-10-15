@@ -40,4 +40,4 @@ use "var self = this" inside of local functions/objects and use self in the rest
     `console.log('All done...');`
 `});`
 
-- Given `myGlobalMethod()` is in global environment, when using `this` to call `aMethod()` defined in `myClass` make sure you call `bind()` on `myGlobalMethod()` e.g. `myGlobalMethod(){ this.aMethod()}.bind(myClass)`
+- Given `myGlobalMethod()` is in global environment, when using `this` to call `aMethod()` defined in `myClass` make sure you call `bind()` on `myGlobalMethod()` e.g. `myGlobalMethod(){ this.aMethod()}.bind(myClass)` See bookmark on the video
