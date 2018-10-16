@@ -41,3 +41,6 @@ use "var self = this" inside of local functions/objects and use self in the rest
 `});`
 
 - Given `myGlobalMethod()` is in global environment, when using `this` to call `aMethod()` defined in `myClass` make sure you call `bind()` on `myGlobalMethod()` e.g. `myGlobalMethod(){ this.aMethod()}.bind(myClass)` See bookmark on the video
+
+- ### bind() Call() and apply()
+bind() returns a function - `call()` takes as first argument the object to which it being bound to then any number of arguments (e.g  `myGlobalMethod(){ this.aMethod()}.bind(myClass, arg1, arg2, argn)` ) but `apply()`  takes an array of arguments for the second arguments (e.g  `myGlobalMethod(){ this.aMethod()}.bind(myClass, []` )
