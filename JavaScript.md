@@ -52,3 +52,5 @@ Use `apply()` to use a function of another class on similar object - see bookmar
 ### Function Currying 
 using `bind()` to make a copy of a function with a pre-set parameter - see multiplyByTwo example
 
+### Function Constructors and Prototypes
+
