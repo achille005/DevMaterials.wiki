@@ -46,5 +46,8 @@ use "var self = this" inside of local functions/objects and use self in the rest
 bind() returns a function - `call()` takes as first argument the object to which it being bound to then any number of arguments (e.g  `myGlobalMethod(){ this.aMethod()}.bind(myClass, arg1, arg2, argn)` ) but `apply()`  takes an array of arguments for the second arguments (e.g  `myGlobalMethod(){ this.aMethod()}.bind(myClass, []` )
 
 ### Function borrowing
-see bookmark
+
+Use `apply()` to use a function of another class on similar object - see bookmark
+
+### Function Currying 
 
