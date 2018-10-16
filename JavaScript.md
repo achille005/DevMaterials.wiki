@@ -50,5 +50,5 @@ bind() returns a function - `call()` takes as first argument the object to which
 Use `apply()` to use a function of another class on similar object - see bookmark
 
 ### Function Currying 
-Making a copy of a function - see multiplyByTwo example
+using `bind()` to make a copy of a function with a pre-set parameter - see multiplyByTwo example
 
