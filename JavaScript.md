@@ -53,4 +53,19 @@ Use `apply()` to use a function of another class on similar object - see bookmar
 using `bind()` to make a copy of a function with a pre-set parameter - see multiplyByTwo example
 
 ### Function Constructors and Prototypes
+Methods added to the prototypes of a parent function prototypes before or after the function is created
+will be made available to the children function objects 
 
+### `extend` keyword 
+from underscore.js library to add other object members to another one.
+
+### Moment.js.com 
+Recommended over built in Date to do date works.
+
+### Oject.prototype.toString.call(myObject) ===> "[some array object]"
+
+### typeof vs instanceof 
+- instanceof check to see if that object is in the prototype chaine
+
+### Two uses of "use strict"
+- either on type of a js file ( global) or local to a function.
