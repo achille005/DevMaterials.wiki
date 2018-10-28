@@ -72,3 +72,8 @@ Recommended over JS built-in Date to manipulate Date.
 - either on type of a js file ( global) or local to a function.
 - when you use "use strict" in your local method to stop this for being a global object (see Section 5, Lecture 13:11)of
 https://www.udemy.com/javascript-advanced/learn/v4/t/lecture/4673464?start=0
+
+### HTML DOM
+- document.querySelector('.className') or document.querySelector('#elementID') or $('#elementId') or $('.className')
+VS 
+- document.getElementByClassName('className') document.getElementById('elementId') 
