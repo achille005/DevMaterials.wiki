@@ -1,4 +1,5 @@
-###Reverting
+### Reverting
+
 1.
 git checkout -- fileName.jsp //revert uncommitted changes
 git checkout -- . //revert many uncommited changes
