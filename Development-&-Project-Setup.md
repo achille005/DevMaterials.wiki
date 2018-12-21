@@ -4,11 +4,13 @@
 2.  cd to C:\myRepo and run 
 "git clone https://ak061a@codecloud.web.att.com/scm/st_myresults/myresults.git"
 3.  Now in your C:\myRepo you should have "myresults" 
-e.g:
+
 4.  Now use this "C:\Users\ak061a\Documents\git\myresults" where .git exist as value of 
 System variable HOME
 
 5. got to eclipse Windows > preferences > git > Configuration and add user.name and user.email entries to 
+
+https://github.com/achille005/DevMaterials/issues/1
 
 ### How to Install Maven on Mac
 
