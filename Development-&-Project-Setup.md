@@ -3,7 +3,7 @@
 1.  got to your git repo ( C:\myRepo ) and execute "git init".
 2.  cd to C:\myRepo and run 
 "git clone https://myUserName@github.com/scm/st_myresults/myproject.git"
-3.  Now in your C:\myRepo you should have "myresults" 
+3.  Now in your C:\myRepo you should have "myproject" 
 
 4.  Now use this "C:\Users\ak061a\Documents\git\myproject" where .git exist as value of 
 System variable HOME
