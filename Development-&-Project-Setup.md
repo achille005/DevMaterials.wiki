@@ -10,6 +10,7 @@ System variable HOME
 
 5. got to eclipse Windows > preferences > git > Configuration and add user.name and user.email entries to 
 
+- See Support images here
 https://github.com/achille005/DevMaterials/issues/1
 
 ### How to Install Maven on Mac
