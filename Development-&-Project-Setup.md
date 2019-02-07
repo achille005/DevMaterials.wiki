@@ -1,3 +1,6 @@
+### error: refusing to create funny ref 'US5526-HA-convert-old-screens2' remotely
+Solution: Configure remote repos and add: refs/heads/name_of_your_new_branch to "Target Ref Name"
+
 ### How to solve the git error fatal: unable to access '.config/git/config'
 
 1.  got to your git repo ( C:\myRepo ) and execute "git init".
