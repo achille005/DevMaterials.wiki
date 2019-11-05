@@ -1,1 +1,0 @@
-* https://github.com/varuncbv/SpringBootRestAPIHibernateJPAMYSQLTutorial/tree/master/springbootrestapiexample* 
