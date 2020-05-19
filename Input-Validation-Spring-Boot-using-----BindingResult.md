@@ -6,7 +6,6 @@
 	}
 
 
-=======================================================================
 	private void processResultBinding(BindingResult bindingResult) {
 		
 				if ((bindingResult != null && bindingResult.hasErrors())) {
@@ -81,7 +80,8 @@
 }
 
 
-======================================================================
+
+
 public abstract class CommonException extends RuntimeException {
 	/**
 	* 
