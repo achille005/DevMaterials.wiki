@@ -5,7 +5,8 @@
 		return new ResponseEntity<>(response, HttpStatus.OK);
 	}
 
-	//TODO: Make this method public and move to some Utils class for other Controllers to reuse
+
+=======================================================================
 	private void processResultBinding(BindingResult bindingResult) {
 		
 				if ((bindingResult != null && bindingResult.hasErrors())) {
