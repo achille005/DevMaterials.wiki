@@ -17,3 +17,6 @@
 
 *Multi-Threading in Spring Boot using CompletableFuture | @Async | JavaTechie
 ** https://youtu.be/3rJBLFA95Io -- 
+
+* Building Microservices | Inter-Service Communication | Parallel API Call | Microservices Tutorials
+** https://youtu.be/Lw6Gxh1k79U?si=jIoZDzii3hW6wvzR 
