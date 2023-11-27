@@ -16,6 +16,8 @@
 ** https://github.com/leanstacks/spring-boot-fundamentals/blob/unit-test-controller/src/test/java/org/example/ws/AbstractControllerTest.java
 
 *Multi-Threading in Spring Boot using CompletableFuture | @Async | JavaTechie
+
+*Singleton implementaion: https://docs.google.com/document/d/1qht588JIpmzJl-FCCm6fPWTeARS_Qqy29ZlKC2IBwZI/edit?pli=1
 ** https://youtu.be/3rJBLFA95Io -- 
 
 * Building Microservices | Inter-Service Communication | Parallel API Call | Microservices Tutorials
